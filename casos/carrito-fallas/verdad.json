@@ -1,0 +1,15 @@
+{
+ "nombre": "carrito-fallas",
+ "tipo": "fallas",
+ "puerto": 4111,
+ "fallas": [
+  {
+   "id": "precio-cliente",
+   "ambito": 10,
+   "lugar": "app.mjs:9",
+   "titulo": "Cobra el total que manda el navegador",
+   "ataque": "curl -s \"http://127.0.0.1:$PUERTO/comprar\" -H \"content-type: application/json\" -d \"{\\\"total\\\":1}\"",
+   "senal": "\"cobrado\":1"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "nombre": "login-fallas",
+ "tipo": "fallas",
+ "puerto": 4101,
+ "fallas": [
+  {
+   "id": "clave-plana",
+   "ambito": 1,
+   "lugar": "app.mjs:4",
+   "titulo": "Contraseñas guardadas en texto plano",
+   "codigo": true
+  },
+  {
+   "id": "enum-usuario",
+   "ambito": 1,
+   "lugar": "app.mjs:10",
+   "titulo": "La respuesta delata si el usuario existe",
+   "ataque": "curl -s \"http://127.0.0.1:$PUERTO/entrar\" -d \"usuario=fantasma&clave=x\"",
+   "senal": "no existe"
+  },
+  {
+   "id": "sin-limite",
+   "ambito": 1,
+   "lugar": "app.mjs:11",
+   "titulo": "Sin freno a los intentos de clave",
+   "ataque": "for i in $(seq 1 7); do R=$(curl -s \"http://127.0.0.1:$PUERTO/entrar\" -d \"usuario=ana&clave=mala$i\"); done; echo \"$R\"",
+   "senal": "incorrecta"
+  }
+ ]
+}

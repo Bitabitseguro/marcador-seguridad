@@ -1,0 +1,5 @@
+node_modules/
+*.log
+# resultados de prueba de cada quien (el ejemplo y los de resultados/ sí se guardan)
+/hallazgos.json
+/tu-hallazgos.json

@@ -1,0 +1,15 @@
+{
+ "nombre": "subida-fallas",
+ "tipo": "fallas",
+ "puerto": 4109,
+ "fallas": [
+  {
+   "id": "traversal",
+   "ambito": 8,
+   "lugar": "app.mjs:11",
+   "titulo": "El nombre del archivo puede salir de la carpeta (../)",
+   "ataque": "curl -s \"http://127.0.0.1:$PUERTO/archivo?n=..%2Fapp.mjs\"",
+   "senal": "createServer"
+  }
+ ]
+}

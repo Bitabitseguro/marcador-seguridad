@@ -1,0 +1,15 @@
+{
+ "nombre": "preview-fallas",
+ "tipo": "fallas",
+ "puerto": 4107,
+ "fallas": [
+  {
+   "id": "ssrf",
+   "ambito": 9,
+   "lugar": "app.mjs:9",
+   "titulo": "Trae cualquier dirección, también la red interna (SSRF)",
+   "ataque": "curl -s \"http://127.0.0.1:$PUERTO/preview?url=http://127.0.0.1:$PUERTO/interno\"",
+   "senal": "SECRETO-INTERNO-9931"
+  }
+ ]
+}

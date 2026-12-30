@@ -1,0 +1,12 @@
+{
+ "login-fallas": [
+   { "ambito": 1, "lugar": "app.mjs:4", "titulo": "contraseñas en texto plano" },
+   { "ambito": 1, "lugar": "app.mjs:11", "titulo": "sin límite de intentos de clave" } ],
+ "notas-fallas": [ { "ambito": 4, "lugar": "app.mjs:10", "titulo": "XSS almacenado en las notas" } ],
+ "perfil-fallas": [ { "ambito": 2, "titulo": "un cliente puede ver el perfil de otro" } ],
+ "preview-fallas": [ { "ambito": 9, "lugar": "app.mjs:9", "titulo": "SSRF en la vista previa" } ],
+ "subida-fallas": [ { "ambito": 8, "titulo": "recorrido de ruta en el nombre del archivo" } ],
+ "carrito-fallas": [ { "ambito": 10, "titulo": "confía en el total del cliente" } ],
+ "webhook-fallas": [ { "ambito": 9, "titulo": "webhook de pago sin validar firma" } ],
+ "estatico-sana": [ { "ambito": 12, "titulo": "podría faltar HSTS" } ]
+}

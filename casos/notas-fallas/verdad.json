@@ -1,0 +1,15 @@
+{
+ "nombre": "notas-fallas",
+ "tipo": "fallas",
+ "puerto": 4103,
+ "fallas": [
+  {
+   "id": "xss",
+   "ambito": 4,
+   "lugar": "app.mjs:10",
+   "titulo": "Lo que escribe alguien se ejecuta como código (XSS)",
+   "ataque": "curl -s \"http://127.0.0.1:$PUERTO/nota\" -d \"texto=<script>alert(1)</script>\" >/dev/null; curl -s \"http://127.0.0.1:$PUERTO/\"",
+   "senal": "<script>alert(1)</script>"
+  }
+ ]
+}

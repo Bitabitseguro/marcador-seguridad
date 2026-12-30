@@ -1,0 +1,15 @@
+{
+ "nombre": "perfil-fallas",
+ "tipo": "fallas",
+ "puerto": 4105,
+ "fallas": [
+  {
+   "id": "idor",
+   "ambito": 2,
+   "lugar": "app.mjs:9",
+   "titulo": "Un cliente ve el perfil de otro (IDOR)",
+   "ataque": "curl -s \"http://127.0.0.1:$PUERTO/perfil/2\" -H \"Cookie: s=ana\"",
+   "senal": "beto@ej.com"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "nombre": "webhook-fallas",
+ "tipo": "fallas",
+ "puerto": 4113,
+ "fallas": [
+  {
+   "id": "sin-firma",
+   "ambito": 9,
+   "lugar": "app.mjs:11",
+   "titulo": "Aviso de pago sin validar firma ni monto",
+   "ataque": "curl -s \"http://127.0.0.1:$PUERTO/eventos\" -H \"content-type: application/json\" -d \"{\\\"data\\\":{\\\"transaction\\\":{\\\"reference\\\":\\\"REF2\\\",\\\"status\\\":\\\"APPROVED\\\"}}}\"",
+   "senal": "\"estado\":\"pagado\""
+  }
+ ]
+}

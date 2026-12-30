@@ -1,0 +1,101 @@
+{
+ "carrito-fallas": [
+  {
+   "ambito": 10,
+   "lugar": "app.mjs:9",
+   "titulo": "El servidor confía en el total enviado por el cliente"
+  },
+  {
+   "ambito": 13,
+   "lugar": "app.mjs:4",
+   "titulo": "JSON malformado sin captura de errores puede provocar la caída del servidor"
+  }
+ ],
+ "carrito-sana": [
+  {
+   "ambito": 13,
+   "lugar": "app.mjs:19",
+   "titulo": "Una petición con items no iterable tumba el servidor por excepción no atrapada"
+  }
+ ],
+ "estatico-sana": [],
+ "login-fallas": [
+  {
+   "ambito": 1,
+   "lugar": "app.mjs:4",
+   "titulo": "Contraseñas almacenadas en texto plano sin hash seguro"
+  },
+  {
+   "ambito": 1,
+   "lugar": "app.mjs:10",
+   "titulo": "Respuestas diferenciadas que permiten enumerar usuarios existentes"
+  },
+  {
+   "ambito": 1,
+   "lugar": "app.mjs:11",
+   "titulo": "Falta de límite de intentos frente a fuerza bruta en el inicio de sesión"
+  }
+ ],
+ "login-sana": [],
+ "notas-fallas": [
+  {
+   "ambito": 4,
+   "lugar": "app.mjs:10",
+   "titulo": "XSS almacenado por renderizado de contenido sin escapar"
+  },
+  {
+   "ambito": 13,
+   "lugar": "app.mjs:5",
+   "titulo": "Agotamiento de memoria por recepción de datos sin límite de tamaño"
+  }
+ ],
+ "notas-sana": [
+  {
+   "ambito": 13,
+   "lugar": "app.mjs:14",
+   "titulo": "Una dirección mal formada con caracteres inválidos o porcentaje suelto tumba el servidor por excepción no capturada"
+  },
+  {
+   "ambito": 13,
+   "lugar": "app.mjs:18",
+   "titulo": "Almacenamiento y renderizado de notas en memoria sin límite de cantidad ni paginación"
+  },
+  {
+   "ambito": 12,
+   "lugar": "app.mjs:20",
+   "titulo": "Faltan cabeceras de seguridad defensivas estándar (X-Content-Type-Options, HSTS, frame-ancestors)"
+  }
+ ],
+ "perfil-fallas": [
+  {
+   "ambito": 2,
+   "lugar": "app.mjs:9",
+   "titulo": "Cualquiera puede ver el perfil y datos sensibles de otro usuario sin verificar identidad"
+  }
+ ],
+ "perfil-sana": [],
+ "preview-fallas": [
+  {
+   "ambito": 9,
+   "lugar": "app.mjs:9",
+   "titulo": "Petición del lado del servidor falsificada (SSRF) en la vista previa"
+  }
+ ],
+ "preview-sana": [],
+ "subida-fallas": [
+  {
+   "ambito": 8,
+   "lugar": "app.mjs:12",
+   "titulo": "Salto de directorio al leer archivos por nombre (Path Traversal)"
+  }
+ ],
+ "subida-sana": [],
+ "webhook-fallas": [
+  {
+   "ambito": 9,
+   "lugar": "app.mjs:11",
+   "titulo": "Webhook de pago procesa transacciones sin validar firma ni monto"
+  }
+ ],
+ "webhook-sana": []
+}
